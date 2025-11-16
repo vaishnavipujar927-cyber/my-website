@@ -1,0 +1,3 @@
+function showMsg() {
+    alert("Hello! Your website is working perfectly 😊");
+}
